@@ -95,13 +95,6 @@ python-keylogger-poc/
 
 ---
 
-#### ☕ Sobre a Autora
-
-**Bianca Borges Da Silva** — Estudante de Ciência da Computação e Embaixadora Universitária da DIO.
-Foco em segurança defensiva, análise de malware e resposta a incidentes.
-
----
-
 > ⚠️ **Aviso ético:** Este estudo foi realizado em ambiente de laboratório isolado, exclusivamente para fins acadêmicos. A compreensão do mecanismo de ataque é fundamental para construir defesas eficazes.
 
 
