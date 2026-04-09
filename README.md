@@ -11,7 +11,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Educational%20Project-3B6D11?style=for-the-badge)
 
-````markdown
+
 #### ☕ Stealth Keylogger em Python
 
 Simulação educacional de um capturador de teclas (Keylogger) desenvolvido em Python.
